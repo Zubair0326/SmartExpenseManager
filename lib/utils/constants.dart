@@ -1,0 +1,1 @@
+const defaultCategories = ['Food','Transport','Groceries','Rent','Bills','Health','Entertainment','Travel','Others'];
